@@ -7,6 +7,10 @@
     //}
     #endregion
 
+    #region Mini Project
+
+    //enum Grade { A, B, C, D, F }
+    #endregion
     internal class Program
     {
         #region Part 3
@@ -33,6 +37,39 @@
         //    circumference = 2 * Math.PI * radius;
         //}
         #endregion
+        #endregion
+
+        #region Mini Project
+        //static Grade GetGrade(int score)
+        //{
+        //    if (score >= 90) return Grade.A;
+        //    else if (score >= 80) return Grade.B;
+        //    else if (score >= 70) return Grade.C;
+        //    else if (score >= 60) return Grade.D;
+        //    else return Grade.F;
+        //}
+
+        //static double CalculateAverage(int[] arr)
+        //{
+        //    int sum = 0;
+        //    foreach (int x in arr)
+        //        sum += x;
+
+        //    return (double)sum / arr.Length;
+        //}
+
+        //static void GetMinMax(int[] arr, out int min, out int max)
+        //{
+        //    min = arr[0];
+        //    max = arr[0];
+
+        //    foreach (int x in arr)
+        //    {
+        //        if (x < min) min = x;
+        //        if (x > max) max = x;
+        //    }
+        //}
+
         #endregion
         static void Main(string[] args)
         {
@@ -169,6 +206,33 @@
             //Console.WriteLine($"Area = {area}");
             //Console.WriteLine($"Circumference = {circumference}");
             #endregion
+            #endregion
+
+            #region Mini Project
+            //int[] scores = new int[5];
+
+            //for (int i = 0; i < 5; i++)
+            //{
+            //    Console.Write($"Enter score for Student {i + 1}: ");
+            //    scores[i] = int.Parse(Console.ReadLine());
+            //}
+
+            //Console.WriteLine("\n--- Report ---");
+
+            //for (int i = 0; i < 5; i++)
+            //{
+            //    Console.WriteLine($"Student {i + 1}: {scores[i]} -> Grade: {GetGrade(scores[i])}");
+            //}
+
+            //double avg = CalculateAverage(scores);
+
+            //int min, max;
+            //GetMinMax(scores, out min, out max);
+
+            //Console.WriteLine($"\nAverage: {avg}");
+            //Console.WriteLine($"Highest Score: {max}");
+            //Console.WriteLine($"Lowest Score: {min}");
+
             #endregion
         }
     }
