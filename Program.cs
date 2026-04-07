@@ -9,6 +9,31 @@
 
     internal class Program
     {
+        #region Part 3
+        #region Q1
+        //static double Add(double a, double b) => a + b;
+        //static double Subtract(double a, double b) => a - b;
+        //static double Multiply(double a, double b) => a * b;
+
+        //static double Divide(double a, double b)
+        //{
+        //    if (b == 0)
+        //    {
+        //        Console.WriteLine("Error: Division by zero");
+        //        return 0;
+        //    }
+        //    return a / b;
+        //}
+        #endregion
+
+        #region Q2
+        //static void CalculateCircle(double radius, out double area, out double circumference)
+        //{
+        //    area = Math.PI * radius * radius;
+        //    circumference = 2 * Math.PI * radius;
+        //}
+        #endregion
+        #endregion
         static void Main(string[] args)
         {
             #region Part 1
@@ -105,6 +130,44 @@
             //}
 
             //Console.WriteLine($"Class Average = {total / 3}");
+            #endregion
+            #endregion
+
+            #region Part 3
+
+            #region Q1
+            //Console.Write("Enter first number: ");
+            //double x = double.Parse(Console.ReadLine());
+
+            //Console.Write("Enter second number: ");
+            //double y = double.Parse(Console.ReadLine());
+
+            //Console.Write("Enter operation (+, -, *, /): ");
+            //char op = Console.ReadKey().KeyChar;
+            //Console.WriteLine();
+
+            //double result = 0;
+
+            //switch (op)
+            //{
+            //    case '+': result = Add(x, y); break;
+            //    case '-': result = Subtract(x, y); break;
+            //    case '*': result = Multiply(x, y); break;
+            //    case '/': result = Divide(x, y); break;
+            //}
+
+            //Console.WriteLine($"Result = {result}");
+            #endregion
+
+            #region Q2
+            //Console.Write("Enter radius: ");
+            //double r = double.Parse(Console.ReadLine());
+
+            //double area, circumference;
+            //CalculateCircle(r, out area, out circumference);
+
+            //Console.WriteLine($"Area = {area}");
+            //Console.WriteLine($"Circumference = {circumference}");
             #endregion
             #endregion
         }
