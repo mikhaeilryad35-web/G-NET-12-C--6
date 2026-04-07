@@ -30,6 +30,83 @@
             //        break;
             //}
             #endregion
+
+            #region Part 2
+            #region Q1
+            //Console.Write("Enter array size: ");
+            //int size = int.Parse(Console.ReadLine());
+
+            //int[] arr = new int[size];
+
+            //for (int i = 0; i < size; i++)
+            //{
+            //    Console.Write($"Enter element [{i}]: ");
+            //    arr[i] = int.Parse(Console.ReadLine());
+            //}
+
+            //int sum = 0;
+            //int max = arr[0];
+            //int min = arr[0];
+
+            //for (int i = 0; i < size; i++)
+            //{
+            //    sum += arr[i];
+
+            //    if (arr[i] > max)
+            //        max = arr[i];
+
+            //    if (arr[i] < min)
+            //        min = arr[i];
+            //}
+
+            //double avg = (double)sum / size;
+
+            //Console.WriteLine($"Sum = {sum}");
+            //Console.WriteLine($"Average = {avg}");
+            //Console.WriteLine($"Max = {max}");
+            //Console.WriteLine($"Min = {min}");
+
+            //Console.Write("Reverse = ");
+            //for (int i = size - 1; i >= 0; i--)
+            //{
+            //    Console.Write(arr[i] + " ");
+            //}
+            #endregion
+
+            #region Q2
+            //int[,] grades = new int[3, 4];
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    Console.WriteLine($"Student {i + 1}:");
+
+            //    for (int j = 0; j < 4; j++)
+            //    {
+            //        Console.Write($"Enter subject {j + 1}: ");
+            //        grades[i, j] = int.Parse(Console.ReadLine());
+            //    }
+            //}
+
+            //double total = 0;
+
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    int sum = 0;
+
+            //    for (int j = 0; j < 4; j++)
+            //    {
+            //        sum += grades[i, j];
+            //    }
+
+            //    double avg = (double)sum / 4;
+            //    Console.WriteLine($"Student {i + 1} Average = {avg}");
+
+            //    total += avg;
+            //}
+
+            //Console.WriteLine($"Class Average = {total / 3}");
+            #endregion
+            #endregion
         }
     }
 }
